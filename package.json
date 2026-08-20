@@ -1,0 +1,16 @@
+{
+  "name": "reference-to-site",
+  "version": "0.1.0",
+  "description": "Measure a reference website in a browser, then build against those measurements instead of guessing.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "extract": "node skills/reference-to-site/scripts/extract.mjs",
+    "postinstall-note": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["claude", "skills", "claude-code", "agents", "design-system", "design-tokens", "frontend"]
+}
